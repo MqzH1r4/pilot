@@ -43,6 +43,7 @@
 | watch | 「〜になったら通知して」「TSLAが〜に達したら教えて」「ストップを監視して」「トレードを監視して」「3:55に決済リマインド」「市場は開いている？」「市場は何時に開く？」「株価を取得して」。または `exitplan` が計画を書いた直後 | [watch/README.md](watch/README.md) | `watch/watch.py` |
 | earnings | 「テスラの決算はどうだった？」「決算を分析して」「今期は何が変わった？」「売上は伸びている？」「10-Qを確認して」「利益率を比較して」「決算コールを要約して」「今週決算発表はある？」。または決算の前後で銘柄をトレードする前 | [earnings/README.md](earnings/README.md) | `earnings/earnings.py` |
 | congress | 「ペロシは何を買っている？」「ナンシー・ペロシを追跡して」「議会議員の取引」「政治家の株取引」「議員がXを買ったか？」「ペロシが開示したら通知して」「ペロシ・トラッカーを実行して」 | [congress/README.md](congress/README.md) | `congress/congress.py` |
+| notify | 「macOSで通知して」「IDEを閉じていても通知して」「バックグラウンド通知を設定して」「ペロシが開示したらmacOS通知」「定期通知の一覧」「通知を止めて」 | [notify/README.md](notify/README.md) | `notify/notify.py` |
 
 ## 1トレードの流れ
 

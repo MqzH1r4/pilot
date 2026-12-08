@@ -26,7 +26,7 @@ cd pilot
 
 ツールはPython 3.8以上で動作し`pip install`は一切不要です。時刻の内部計算や設定ファイルは米国サマータイムに自動対応するためニューヨーク時間（ET）基準で管理し、画面への表示時刻はJSTを主表示、ETも併記で出力します。SECツール（ニュースの開示書類、決算アナリスト）はユーザー識別のために名前とメールアドレスを求めます`trader/config.json`に`"sec_user_agent": "Your Name you@example.com"`と記載するか、環境変数`SEC_USER_AGENT`を設定してください。
 
-## 11のツール一覧
+## 12のツール一覧
 
 | 名前 | 役割 | 内容 |
 | --- | --- | --- |
@@ -41,6 +41,7 @@ cd pilot
 | `/watch` | 価格アラート | 指定価格・ストップ・寄り付きベルに到達したときに通知。 |
 | `/earnings` | 決算アナリスト | 決算報告書を読み取り、前期・前年同期から何が変わったかを要約。 |
 | `/congress` | ペロシ・トラッカー | 米国議会議員の株式売買開示（PTR）が公開された直後に読み取り。 |
+| `/notify` | macOS バックグラウンド通知 | Antigravity を閉じていても `launchd` で `congress` / `watch` / `catalyst` を定期監視し、macOS 通知センターへ通知。 |
 
 ## 使い方
 
@@ -79,6 +80,7 @@ python3 watch/watch.py add --from-plan                        # ストップ、�
 python3 watch/watch.py check                                  # 到達したアラートを1回だけ通知
 python3 earnings/earnings.py TSLA                                   # 四半期業績、成長率、EPS
 python3 congress/congress.py index --member pelosi                     # 今年のPTR一覧
+python3 notify/notify.py install congress --name pelosi -- --member pelosi --read  # macOS バックグラウンド通知（launchd）
 ```
 
 ## 注意事項
@@ -115,6 +117,7 @@ order/        README.md, order.py
 watch/        README.md, watch.py, alerts.example.json
 earnings/     README.md, earnings.py, metrics.example.json
 congress/     README.md, congress.py
+notify/       README.md, notify.py
 AGENTS.md     IDE の AI エージェント向け指示書（言葉から手順書への対応表）
 ```
 
