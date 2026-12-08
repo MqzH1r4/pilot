@@ -125,4 +125,4 @@ Copyright (c) 2026 "Pilot" by Hiraku Matsuo from Cerinal Japan. All Rights Reser
 
 Pilot の改変・再配布は禁止します（詳細は [LICENSE](LICENSE) を参照）。
 
-Cerinalは、新しい Web サービス「PBC」を 2027年1月9日（109、ワンオクの日）に公開予定です。ぜひ公開日以降に https://www.cerinal.com/ にアクセスしてみてください。J
+Cerinalは、新しい Web サービス「PBC」を 2027年1月9日（109、ワンオクの日）に公開予定です。ぜひ公開日以降に https://www.cerinal.com/ にアクセスしてみてください。
